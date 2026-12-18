@@ -1,0 +1,135 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ai.xnotify",
+    "module": "events-staging",
+    "version": "1.2.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "events-staging-1.2.10.aar",
+          "url": "events-staging-1.2.10.aar",
+          "size": 396121,
+          "sha512": "f2b4d73f3278f1867165855cd8c5d39626844854e301be5367a59063757c29315019768df1026fcdaa0c67d8912375839022a69246026f34762fb333050c181e",
+          "sha256": "6abc10225d2e7462da8ad6f5b83e984dd73c618ab5f1ac5fa7e256a3cd3dbb5d",
+          "sha1": "9769685b387f1c7683f1db1c2acfc4758b94f29d",
+          "md5": "c100c04e1c465a85c32d016bdfdcc0c2"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "ai.xnotify",
+          "name": "events-staging",
+          "version": "1.2.10"
+        },
+        {
+          "group": "ai.xnotify",
+          "name": "events-sdk",
+          "version": "1.2.10"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.9.1"
+          }
+        },
+        {
+          "group": "ai.xnotify",
+          "module": "store",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "events-staging-1.2.10.aar",
+          "url": "events-staging-1.2.10.aar",
+          "size": 396121,
+          "sha512": "f2b4d73f3278f1867165855cd8c5d39626844854e301be5367a59063757c29315019768df1026fcdaa0c67d8912375839022a69246026f34762fb333050c181e",
+          "sha256": "6abc10225d2e7462da8ad6f5b83e984dd73c618ab5f1ac5fa7e256a3cd3dbb5d",
+          "sha1": "9769685b387f1c7683f1db1c2acfc4758b94f29d",
+          "md5": "c100c04e1c465a85c32d016bdfdcc0c2"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "ai.xnotify",
+          "name": "events-staging",
+          "version": "1.2.10"
+        },
+        {
+          "group": "ai.xnotify",
+          "name": "events-sdk",
+          "version": "1.2.10"
+        }
+      ]
+    }
+  ]
+}
