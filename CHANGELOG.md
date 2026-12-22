@@ -1,4 +1,7 @@
 
+## 2026-12-22 · global
+- ai.xnotify:events-global:1.1.2 (store 1.10.1) · First release on maven.xnotify.ai
+
 ## 2026-12-22 · pk
 - ai.xnotify:events-pk:1.0.4 (store 1.10.1) · First release on maven.xnotify.ai
 
