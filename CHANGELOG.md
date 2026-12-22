@@ -1,4 +1,7 @@
 
+## 2026-12-22 · global
+- ai.xnotify:push-global:4.2.8 (store 1.10.1) · Inbox status bar colour, message spacing options, and a choice of what a push tap opens
+
 ## 2026-12-18 · staging
 - ai.xnotify:events-staging:1.2.10 (store 1.10.1) · First release on maven.xnotify.ai
 - ai.xnotify:push-staging:4.3.10 (store 1.10.1) · First release on maven.xnotify.ai
