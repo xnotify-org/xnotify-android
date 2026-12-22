@@ -1,4 +1,7 @@
 
+## 2026-12-22 · pk
+- ai.xnotify:push-pk:4.1.5 (store 1.10.1) · Inbox status bar colour, message spacing options, and a choice of what a push tap opens
+
 ## 2026-12-22 · global
 - ai.xnotify:push-global:4.2.8 (store 1.10.1) · Inbox status bar colour, message spacing options, and a choice of what a push tap opens
 
