@@ -1,4 +1,7 @@
 
+## 2026-12-29 · staging
+- ai.xnotify:events-staging:1.2.11 (store 1.10.1) · Events: fixes a crash on launch in release apps built with Android Gradle plugin 9
+
 ## 2026-12-22 · global
 - ai.xnotify:events-global:1.1.2 (store 1.10.1) · First release on maven.xnotify.ai
 
