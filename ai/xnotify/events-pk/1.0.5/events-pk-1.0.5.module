@@ -1,0 +1,135 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ai.xnotify",
+    "module": "events-pk",
+    "version": "1.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "events-pk-1.0.5.aar",
+          "url": "events-pk-1.0.5.aar",
+          "size": 396413,
+          "sha512": "3b24f48d717130b154404a0051d746909d6795a87d9dc1d356fc928046e5c0cb29b4407a6d2c3cbf5fb0120067905c5e642fc0fb923315f34f448b582d451d87",
+          "sha256": "972286e1d94f8e6547f12375c36660887179e5ca0d9c396885c0d009f4dea270",
+          "sha1": "cd7738e331000c4eadb9ceb6013105e59533057c",
+          "md5": "6b78420e2ce718a4b5314245b71aa647"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "ai.xnotify",
+          "name": "events-sdk",
+          "version": "1.0.5"
+        },
+        {
+          "group": "ai.xnotify",
+          "name": "events-pk",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.9.1"
+          }
+        },
+        {
+          "group": "ai.xnotify",
+          "module": "store",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "events-pk-1.0.5.aar",
+          "url": "events-pk-1.0.5.aar",
+          "size": 396413,
+          "sha512": "3b24f48d717130b154404a0051d746909d6795a87d9dc1d356fc928046e5c0cb29b4407a6d2c3cbf5fb0120067905c5e642fc0fb923315f34f448b582d451d87",
+          "sha256": "972286e1d94f8e6547f12375c36660887179e5ca0d9c396885c0d009f4dea270",
+          "sha1": "cd7738e331000c4eadb9ceb6013105e59533057c",
+          "md5": "6b78420e2ce718a4b5314245b71aa647"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "ai.xnotify",
+          "name": "events-sdk",
+          "version": "1.0.5"
+        },
+        {
+          "group": "ai.xnotify",
+          "name": "events-pk",
+          "version": "1.0.5"
+        }
+      ]
+    }
+  ]
+}
