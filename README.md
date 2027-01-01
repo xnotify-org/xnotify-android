@@ -11,7 +11,7 @@ Maven repository: https://maven.xnotify.ai
 | `ai.xnotify:events-staging` | 1.2.11 |
 | `ai.xnotify:push-global` | 4.2.8 |
 | `ai.xnotify:push-pk` | 4.1.5 |
-| `ai.xnotify:push-staging` | 4.3.10 |
+| `ai.xnotify:push-staging` | 4.3.11 |
 | `ai.xnotify:store` | 1.10.1 |
 <!-- versions:end -->
 

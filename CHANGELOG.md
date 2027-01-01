@@ -1,4 +1,7 @@
 
+## 2027-01-01 · staging
+- ai.xnotify:push-staging:4.3.11 (store 1.10.1) · Push: tapping a push without a link opens the inbox, a push sent with the inbox off opens only the app, showInbox without a message id opens the inbox. Inbox: the unread count updates when the inbox opens, not only after Load More
+
 ## 2026-12-29 · pk
 - ai.xnotify:events-pk:1.0.5 (store 1.10.1) · Events: fixes a crash on launch in release apps built with Android Gradle plugin 9
 
